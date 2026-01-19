@@ -1,0 +1,276 @@
+torch 1.10.1
+transformers 4.28.0
+accelerate 0.18.0
+# of gpus:  1
+loading llm model /home/yh114/workdir/models/decapoda-research-llama-7B-hf
+use device  cuda:0
+pruning starts
+加载校准数据
+数据集加载完成
+正在修剪第0层，名称: self_attn.q_proj
+正在修剪第0层，名称: self_attn.k_proj
+正在修剪第0层，名称: self_attn.v_proj
+正在修剪第0层，名称: self_attn.o_proj
+正在修剪第0层，名称: mlp.gate_proj
+正在修剪第0层，名称: mlp.down_proj
+正在修剪第0层，名称: mlp.up_proj
+正在修剪第1层，名称: self_attn.q_proj
+正在修剪第1层，名称: self_attn.k_proj
+正在修剪第1层，名称: self_attn.v_proj
+正在修剪第1层，名称: self_attn.o_proj
+正在修剪第1层，名称: mlp.gate_proj
+正在修剪第1层，名称: mlp.down_proj
+正在修剪第1层，名称: mlp.up_proj
+正在修剪第2层，名称: self_attn.q_proj
+正在修剪第2层，名称: self_attn.k_proj
+正在修剪第2层，名称: self_attn.v_proj
+正在修剪第2层，名称: self_attn.o_proj
+正在修剪第2层，名称: mlp.gate_proj
+正在修剪第2层，名称: mlp.down_proj
+正在修剪第2层，名称: mlp.up_proj
+正在修剪第3层，名称: self_attn.q_proj
+正在修剪第3层，名称: self_attn.k_proj
+正在修剪第3层，名称: self_attn.v_proj
+正在修剪第3层，名称: self_attn.o_proj
+正在修剪第3层，名称: mlp.gate_proj
+正在修剪第3层，名称: mlp.down_proj
+正在修剪第3层，名称: mlp.up_proj
+正在修剪第4层，名称: self_attn.q_proj
+正在修剪第4层，名称: self_attn.k_proj
+正在修剪第4层，名称: self_attn.v_proj
+正在修剪第4层，名称: self_attn.o_proj
+正在修剪第4层，名称: mlp.gate_proj
+正在修剪第4层，名称: mlp.down_proj
+正在修剪第4层，名称: mlp.up_proj
+正在修剪第5层，名称: self_attn.q_proj
+正在修剪第5层，名称: self_attn.k_proj
+正在修剪第5层，名称: self_attn.v_proj
+正在修剪第5层，名称: self_attn.o_proj
+正在修剪第5层，名称: mlp.gate_proj
+正在修剪第5层，名称: mlp.down_proj
+正在修剪第5层，名称: mlp.up_proj
+正在修剪第6层，名称: self_attn.q_proj
+正在修剪第6层，名称: self_attn.k_proj
+正在修剪第6层，名称: self_attn.v_proj
+正在修剪第6层，名称: self_attn.o_proj
+正在修剪第6层，名称: mlp.gate_proj
+正在修剪第6层，名称: mlp.down_proj
+正在修剪第6层，名称: mlp.up_proj
+正在修剪第7层，名称: self_attn.q_proj
+正在修剪第7层，名称: self_attn.k_proj
+正在修剪第7层，名称: self_attn.v_proj
+正在修剪第7层，名称: self_attn.o_proj
+正在修剪第7层，名称: mlp.gate_proj
+正在修剪第7层，名称: mlp.down_proj
+正在修剪第7层，名称: mlp.up_proj
+正在修剪第8层，名称: self_attn.q_proj
+正在修剪第8层，名称: self_attn.k_proj
+正在修剪第8层，名称: self_attn.v_proj
+正在修剪第8层，名称: self_attn.o_proj
+正在修剪第8层，名称: mlp.gate_proj
+正在修剪第8层，名称: mlp.down_proj
+正在修剪第8层，名称: mlp.up_proj
+正在修剪第9层，名称: self_attn.q_proj
+正在修剪第9层，名称: self_attn.k_proj
+正在修剪第9层，名称: self_attn.v_proj
+正在修剪第9层，名称: self_attn.o_proj
+正在修剪第9层，名称: mlp.gate_proj
+正在修剪第9层，名称: mlp.down_proj
+正在修剪第9层，名称: mlp.up_proj
+正在修剪第10层，名称: self_attn.q_proj
+正在修剪第10层，名称: self_attn.k_proj
+正在修剪第10层，名称: self_attn.v_proj
+正在修剪第10层，名称: self_attn.o_proj
+正在修剪第10层，名称: mlp.gate_proj
+正在修剪第10层，名称: mlp.down_proj
+正在修剪第10层，名称: mlp.up_proj
+正在修剪第11层，名称: self_attn.q_proj
+正在修剪第11层，名称: self_attn.k_proj
+正在修剪第11层，名称: self_attn.v_proj
+正在修剪第11层，名称: self_attn.o_proj
+正在修剪第11层，名称: mlp.gate_proj
+正在修剪第11层，名称: mlp.down_proj
+正在修剪第11层，名称: mlp.up_proj
+正在修剪第12层，名称: self_attn.q_proj
+正在修剪第12层，名称: self_attn.k_proj
+正在修剪第12层，名称: self_attn.v_proj
+正在修剪第12层，名称: self_attn.o_proj
+正在修剪第12层，名称: mlp.gate_proj
+正在修剪第12层，名称: mlp.down_proj
+正在修剪第12层，名称: mlp.up_proj
+正在修剪第13层，名称: self_attn.q_proj
+正在修剪第13层，名称: self_attn.k_proj
+正在修剪第13层，名称: self_attn.v_proj
+正在修剪第13层，名称: self_attn.o_proj
+正在修剪第13层，名称: mlp.gate_proj
+正在修剪第13层，名称: mlp.down_proj
+正在修剪第13层，名称: mlp.up_proj
+正在修剪第14层，名称: self_attn.q_proj
+正在修剪第14层，名称: self_attn.k_proj
+正在修剪第14层，名称: self_attn.v_proj
+正在修剪第14层，名称: self_attn.o_proj
+正在修剪第14层，名称: mlp.gate_proj
+正在修剪第14层，名称: mlp.down_proj
+正在修剪第14层，名称: mlp.up_proj
+正在修剪第15层，名称: self_attn.q_proj
+正在修剪第15层，名称: self_attn.k_proj
+正在修剪第15层，名称: self_attn.v_proj
+正在修剪第15层，名称: self_attn.o_proj
+正在修剪第15层，名称: mlp.gate_proj
+正在修剪第15层，名称: mlp.down_proj
+正在修剪第15层，名称: mlp.up_proj
+正在修剪第16层，名称: self_attn.q_proj
+正在修剪第16层，名称: self_attn.k_proj
+正在修剪第16层，名称: self_attn.v_proj
+正在修剪第16层，名称: self_attn.o_proj
+正在修剪第16层，名称: mlp.gate_proj
+正在修剪第16层，名称: mlp.down_proj
+正在修剪第16层，名称: mlp.up_proj
+正在修剪第17层，名称: self_attn.q_proj
+正在修剪第17层，名称: self_attn.k_proj
+正在修剪第17层，名称: self_attn.v_proj
+正在修剪第17层，名称: self_attn.o_proj
+正在修剪第17层，名称: mlp.gate_proj
+正在修剪第17层，名称: mlp.down_proj
+正在修剪第17层，名称: mlp.up_proj
+正在修剪第18层，名称: self_attn.q_proj
+正在修剪第18层，名称: self_attn.k_proj
+正在修剪第18层，名称: self_attn.v_proj
+正在修剪第18层，名称: self_attn.o_proj
+正在修剪第18层，名称: mlp.gate_proj
+正在修剪第18层，名称: mlp.down_proj
+正在修剪第18层，名称: mlp.up_proj
+正在修剪第19层，名称: self_attn.q_proj
+正在修剪第19层，名称: self_attn.k_proj
+正在修剪第19层，名称: self_attn.v_proj
+正在修剪第19层，名称: self_attn.o_proj
+正在修剪第19层，名称: mlp.gate_proj
+正在修剪第19层，名称: mlp.down_proj
+正在修剪第19层，名称: mlp.up_proj
+正在修剪第20层，名称: self_attn.q_proj
+正在修剪第20层，名称: self_attn.k_proj
+正在修剪第20层，名称: self_attn.v_proj
+正在修剪第20层，名称: self_attn.o_proj
+正在修剪第20层，名称: mlp.gate_proj
+正在修剪第20层，名称: mlp.down_proj
+正在修剪第20层，名称: mlp.up_proj
+正在修剪第21层，名称: self_attn.q_proj
+正在修剪第21层，名称: self_attn.k_proj
+正在修剪第21层，名称: self_attn.v_proj
+正在修剪第21层，名称: self_attn.o_proj
+正在修剪第21层，名称: mlp.gate_proj
+正在修剪第21层，名称: mlp.down_proj
+正在修剪第21层，名称: mlp.up_proj
+正在修剪第22层，名称: self_attn.q_proj
+正在修剪第22层，名称: self_attn.k_proj
+正在修剪第22层，名称: self_attn.v_proj
+正在修剪第22层，名称: self_attn.o_proj
+正在修剪第22层，名称: mlp.gate_proj
+正在修剪第22层，名称: mlp.down_proj
+正在修剪第22层，名称: mlp.up_proj
+正在修剪第23层，名称: self_attn.q_proj
+正在修剪第23层，名称: self_attn.k_proj
+正在修剪第23层，名称: self_attn.v_proj
+正在修剪第23层，名称: self_attn.o_proj
+正在修剪第23层，名称: mlp.gate_proj
+正在修剪第23层，名称: mlp.down_proj
+正在修剪第23层，名称: mlp.up_proj
+正在修剪第24层，名称: self_attn.q_proj
+正在修剪第24层，名称: self_attn.k_proj
+正在修剪第24层，名称: self_attn.v_proj
+正在修剪第24层，名称: self_attn.o_proj
+正在修剪第24层，名称: mlp.gate_proj
+正在修剪第24层，名称: mlp.down_proj
+正在修剪第24层，名称: mlp.up_proj
+正在修剪第25层，名称: self_attn.q_proj
+正在修剪第25层，名称: self_attn.k_proj
+正在修剪第25层，名称: self_attn.v_proj
+正在修剪第25层，名称: self_attn.o_proj
+正在修剪第25层，名称: mlp.gate_proj
+正在修剪第25层，名称: mlp.down_proj
+正在修剪第25层，名称: mlp.up_proj
+正在修剪第26层，名称: self_attn.q_proj
+正在修剪第26层，名称: self_attn.k_proj
+正在修剪第26层，名称: self_attn.v_proj
+正在修剪第26层，名称: self_attn.o_proj
+正在修剪第26层，名称: mlp.gate_proj
+正在修剪第26层，名称: mlp.down_proj
+正在修剪第26层，名称: mlp.up_proj
+正在修剪第27层，名称: self_attn.q_proj
+正在修剪第27层，名称: self_attn.k_proj
+正在修剪第27层，名称: self_attn.v_proj
+正在修剪第27层，名称: self_attn.o_proj
+正在修剪第27层，名称: mlp.gate_proj
+正在修剪第27层，名称: mlp.down_proj
+正在修剪第27层，名称: mlp.up_proj
+正在修剪第28层，名称: self_attn.q_proj
+正在修剪第28层，名称: self_attn.k_proj
+正在修剪第28层，名称: self_attn.v_proj
+正在修剪第28层，名称: self_attn.o_proj
+正在修剪第28层，名称: mlp.gate_proj
+正在修剪第28层，名称: mlp.down_proj
+正在修剪第28层，名称: mlp.up_proj
+正在修剪第29层，名称: self_attn.q_proj
+正在修剪第29层，名称: self_attn.k_proj
+正在修剪第29层，名称: self_attn.v_proj
+正在修剪第29层，名称: self_attn.o_proj
+正在修剪第29层，名称: mlp.gate_proj
+正在修剪第29层，名称: mlp.down_proj
+正在修剪第29层，名称: mlp.up_proj
+正在修剪第30层，名称: self_attn.q_proj
+正在修剪第30层，名称: self_attn.k_proj
+正在修剪第30层，名称: self_attn.v_proj
+正在修剪第30层，名称: self_attn.o_proj
+正在修剪第30层，名称: mlp.gate_proj
+正在修剪第30层，名称: mlp.down_proj
+正在修剪第30层，名称: mlp.up_proj
+正在修剪第31层，名称: self_attn.q_proj
+正在修剪第31层，名称: self_attn.k_proj
+正在修剪第31层，名称: self_attn.v_proj
+正在修剪第31层，名称: self_attn.o_proj
+正在修剪第31层，名称: mlp.gate_proj
+正在修剪第31层，名称: mlp.down_proj
+正在修剪第31层，名称: mlp.up_proj
+pruning time:  112.6964156627655
+******************************
+layer 0 sparsity 0.500000
+layer 1 sparsity 0.500000
+layer 2 sparsity 0.500000
+layer 3 sparsity 0.500000
+layer 4 sparsity 0.500000
+layer 5 sparsity 0.500000
+layer 6 sparsity 0.500000
+layer 7 sparsity 0.500000
+layer 8 sparsity 0.500000
+layer 9 sparsity 0.500000
+layer 10 sparsity 0.519376
+layer 11 sparsity 0.500000
+layer 12 sparsity 0.500000
+layer 13 sparsity 0.500000
+layer 14 sparsity 0.500000
+layer 15 sparsity 0.500000
+layer 16 sparsity 0.500000
+layer 17 sparsity 0.500000
+layer 18 sparsity 0.500000
+layer 19 sparsity 0.500000
+layer 20 sparsity 0.500000
+layer 21 sparsity 0.500000
+layer 22 sparsity 0.500000
+layer 23 sparsity 0.500000
+layer 24 sparsity 0.500000
+layer 25 sparsity 0.500000
+layer 26 sparsity 0.500000
+layer 27 sparsity 0.500000
+layer 28 sparsity 0.500000
+layer 29 sparsity 0.500000
+layer 30 sparsity 0.500000
+layer 31 sparsity 0.500000
+sparsity sanity check 0.5006
+******************************
+evaluating on wikitext2
+nsamples 166
+sample 0
+sample 50
+sample 100
+sample 150
+wikitext perplexity 15.942238807678223

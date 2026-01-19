@@ -1,0 +1,2 @@
+method	actual_sparsity	ppl_test	num_samples
+pruner-zero	0.5006	15.9422	128
